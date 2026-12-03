@@ -6,7 +6,7 @@
 
 ## Direct APK Download (Always Latest Version)
 
-- **Latest Release APK (`v1.0.9`):**
+- **Latest Release APK (`v1.0.10`):**
   https://github.com/shdklshoaib/MessPulse/releases/latest/download/MessPulse-release.apk
 - **All Releases Page:**
   https://github.com/shdklshoaib/MessPulse/releases/latest
