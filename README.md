@@ -1,13 +1,15 @@
 # MessPulse — Cloud Mess & Meal Management App
 
 <p align="center">
-  <strong>সবার জন্য সহজ, স্বচ্ছ এবং ক্লাউড-সিঙ্কড মেস ও মিল ম্যানেজমেন্ট অ্যাপ</strong>
+  <strong>সবার জন্য সহজ, স্বচ্ছ এবং ক্লাউড-সিঙ্কড মেস ও মিল ম্যানেজমেন্ট অ্যাপ</strong><br/><br/>
+  <a href="https://github.com/shdklshoaib/MessPulse/releases/latest/download/MessPulse-release.apk">
+    <img src="https://img.shields.io/badge/Download_Now-MessPulse_APK-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Download Now" />
+  </a>
 </p>
 
-## Direct APK Download (Always Latest Version)
+## Direct APK Download (`Download Now`)
 
-- **Latest Release APK (`v1.0.10`):**
-  https://github.com/shdklshoaib/MessPulse/releases/latest/download/MessPulse-release.apk
+- **[Download Now — Latest APK (`v1.0.11`)](https://github.com/shdklshoaib/MessPulse/releases/latest/download/MessPulse-release.apk)**
 - **All Releases Page:**
   https://github.com/shdklshoaib/MessPulse/releases/latest
 
